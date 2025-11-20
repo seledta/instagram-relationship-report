@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local Instagram exports (DO NOT COMMIT)
+*.html
+*.htm
+
+# Reports & history
+*.csv
+previous_followers.txt
+
+# Mac junk
+.DS_Store

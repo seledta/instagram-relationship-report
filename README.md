@@ -52,12 +52,13 @@ On **later runs**, it compares the new export to that baseline and identifies **
 - Tkinter (included with the standard Python installer on macOS/Windows)
 
 
-## Privavy
+## Privacy
 
--This tool never logs into your Instagram account and never sends your data anywhere.
--You provide the HTML exports manually.
--All parsing happens locally on your machine.
--You control the CSV output.
+This tool never logs into your Instagram account and never sends your data anywhere.
+
+- You provide the HTML exports manually.
+- All parsing happens locally on your machine.
+- You control the CSV output.
 ---
 
 ## How to run
